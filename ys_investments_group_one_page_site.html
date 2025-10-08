@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>YS Investments Group</title>
+  <meta name="description" content="YS Investments Group is a privately held holding company focused on building and funding ventures across technology, data, and asset development." />
+  <meta property="og:title" content="YS Investments Group" />
+  <meta property="og:description" content="Privately held holding company building companies and creating long-term value." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/og-image.jpg" />
+  <meta name="theme-color" content="#0B1736" />
+  <link rel="icon" href="/favicon.ico" />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --fg: #101113;
+      --muted: #5a6270;
+      --accent: #0B1736;
+      --accent-2: #1B1B1B;
+      --border: #e8eaee;
+      --card: #f7f8fb;
+      --radius: 16px;
+      --shadow: 0 6px 24px rgba(16,17,19,.08), 0 2px 8px rgba(16,17,19,.06);
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0; font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      color: var(--fg); background: var(--bg);
+      -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { width: min(1080px, 92vw); margin: 0 auto; }
+    header { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,.8); backdrop-filter: saturate(1.2) blur(8px); border-bottom: 1px solid var(--border); }
+    .nav { display: flex; align-items: center; justify-content: space-between; padding: 14px 0; }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 700; letter-spacing: .2px; color: var(--accent-2); }
+    .brand-mark { width: 36px; height: 36px; border-radius: 12px; background: linear-gradient(135deg, var(--accent), #193a7a); box-shadow: var(--shadow); display: grid; place-items: center; color: #fff; font-weight: 800; }
+    .nav-links { display: flex; gap: 22px; }
+    .nav-links a { color: var(--fg); font-weight: 600; }
+    .cta { display: inline-block; background: var(--accent); color: #fff; padding: 10px 16px; border-radius: 999px; font-weight: 700; box-shadow: var(--shadow); }
+    .cta:hover { filter: brightness(1.05); text-decoration: none; }
+    .hero { padding: 80px 0 48px; }
+    .hero-inner { display: grid; grid-template-columns: 1.15fr .85fr; gap: 36px; align-items: center; }
+    .h-eyebrow { color: var(--muted); font-weight: 700; text-transform: uppercase; font-size: 12px; letter-spacing: .16em; }
+    h1 { font-size: clamp(34px, 5vw, 56px); line-height: 1.02; margin: 10px 0 14px; letter-spacing: -0.02em; }
+    .lead { font-size: clamp(16px, 1.6vw, 20px); color: var(--muted); max-width: 64ch; }
+    .hero-actions { margin-top: 26px; display: flex; gap: 12px; flex-wrap: wrap; }
+    .hero-card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 22px; box-shadow: var(--shadow); }
+    .kpis { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+    .kpi { background: #fff; border: 1px solid var(--border); border-radius: 14px; padding: 16px; }
+    .kpi b { font-size: 22px; }
+    .kpi small { color: var(--muted); display: block; margin-top: 4px; }
+    section { padding: 64px 0; }
+    h2 { font-size: clamp(24px, 3.6vw, 36px); margin: 0 0 12px; letter-spacing: -.01em; }
+    p { line-height: 1.6; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .card { background: #fff; border: 1px solid var(--border); border-radius: var(--radius); padding: 22px; box-shadow: var(--shadow); }
+    .muted { color: var(--muted); }
+    .contact { display: grid; grid-template-columns: 1.2fr .8fr; gap: 24px; }
+    form { display: grid; gap: 12px; }
+    input, textarea { width: 100%; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--border); font: inherit; }
+    textarea { min-height: 120px; resize: vertical; }
+    .btn { background: var(--accent); color: #fff; padding: 12px 18px; border: none; border-radius: 12px; font-weight: 700; cursor: pointer; }
+    .btn:hover { filter: brightness(1.05); }
+    footer { padding: 28px 0 56px; color: var(--muted); border-top: 1px solid var(--border); }
+    @media (max-width: 960px) { .hero-inner, .contact { grid-template-columns: 1fr; } .grid-3 { grid-template-columns: 1fr; } .nav-links { display: none; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden>YS</div>
+        <span>YS Investments Group</span>
+      </div>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#services">What We Do</a>
+        <a class="cta" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div>
+          <div class="h-eyebrow">Strategic Holdings</div>
+          <h1>Building Companies. Creating Long‑Term Value.</h1>
+          <p class="lead">YS Investments Group is a privately held holding company focused on building and funding ventures that create lasting impact across technology, data, and asset development.</p>
+          <div class="hero-actions">
+            <a href="#contact" class="cta">Contact Us</a>
+            <a href="#about">Learn More</a>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="Highlights">
+          <div class="kpis">
+            <div class="kpi"><b>Capital & Oversight</b><small>Funding + operational discipline for each subsidiary</small></div>
+            <div class="kpi"><b>Structured Growth</b><small>Data‑driven strategy and efficient scaling</small></div>
+            <div class="kpi"><b>Long‑Term Focus</b><small>Sustainable results over quick wins</small></div>
+            <div class="kpi"><b>Partnership First</b><small>We grow with teams we believe in</small></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <h2>Who We Are</h2>
+        <p>YS Investments Group is a diversified holding company that owns and manages a portfolio of businesses across multiple industries. We provide capital, strategic direction, and operational support that allow our subsidiaries to scale efficiently and maintain long‑term stability.</p>
+        <div class="card" style="margin-top:16px">
+          <strong>Our Philosophy</strong>
+          <p class="muted" style="margin:8px 0 0">Growth is intentional. Every partnership, investment, and decision we make is driven by strategy and backed by real‑world experience. We focus on sustainable results and measurable outcomes.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio">
+      <div class="container">
+        <h2>Portfolio</h2>
+        <div class="grid-3" style="margin-top:12px">
+          <div class="card">
+            <h3 style="margin:0 0 6px"><a href="https://www.learnfitech.com" target="_blank">LearnFi Technologies</a></h3>
+            <p class="muted">Education &amp; Data Training</p>
+          </div>
+          <div class="card">
+            <h3 style="margin:0 0 6px">OmniSolve Systems</h3>
+            <p class="muted">Technology &amp; Government Solutions</p>
+          </div>
+          <div class="card">
+            <h3 style="margin:0 0 6px">YS AssetCo</h3>
+            <p class="muted">Real Estate &amp; Asset Management</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <h2>What We Do</h2>
+        <div class="grid-3" style="margin-top:12px">
+          <div class="card">
+            <h3 style="margin:0 0 6px">Capital &amp; Funding</h3>
+            <p class="muted">We provide the resources and structure new ventures need to launch and grow.</p>
+          </div>
+          <div class="card">
+            <h3 style="margin:0 0 6px">Operational Management</h3>
+            <p class="muted">We streamline processes, strengthen systems, and drive efficiency across our subsidiaries.</p>
+          </div>
+          <div class="card">
+            <h3 style="margin:0 0 6px">Strategic Growth</h3>
+            <p class="muted">We focus on scaling through partnerships, smart investments, and data‑driven decisions.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container contact">
+        <div>
+          <h2>Let’s Connect</h2>
+          <p class="muted">For business inquiries or partnership opportunities, use the form or email us directly.</p>
+          <form onsubmit="event.preventDefault(); alert('Thanks — your message has been noted. Connect via info@ysinvestmentsgroup.com for faster response.');">
+            <input type="text" name="name" placeholder="Your name" required />
+            <input type="email" name="email" placeholder="Email" required />
+            <textarea name="message" placeholder="Message"></textarea>
+            <button class="btn" type="submit">Send Message</button>
+          </form>
+        </div>
+        <aside class="card">
+          <h3 style="margin-top:0">Contact Details</h3>
+          <p class="muted" style="margin:6px 0 0">Email: <a href="mailto:info@ysinvestmentsgroup.com">info@ysinvestmentsgroup.com</a></p>         
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <small>© <span id="y"></span> YS Investments Group. All Rights Reserved.</small>
+    </div>
+  </footer>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
